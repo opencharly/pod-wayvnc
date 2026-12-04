@@ -48,7 +48,7 @@ reachable `127.0.0.1:${HOST_PORT:5900}`.
 - `charly.yml` — the `wayvnc:` candy entity (description, `require`, `port`,
   `distro`, `service`, `plan`) plus its `skill:` entity.
 - `wayvnc-wrapper` — the launcher copied into `~/.local/bin`.
-- `.github/workflows/tag-on-merge.yml` — CalVer tag + `CHANGELOG/` on merge.
+- `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — this user overview.
 
 ## Related
