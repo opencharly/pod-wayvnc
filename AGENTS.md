@@ -6,7 +6,7 @@ at the repo root plus its launcher.
 
 Canonical files:
 
-- `charly.yml` — the `wayvnc:` candy entity (description, `require`, `port`,
+- `charly.yml` — the `wayvnc:` candy entity (description, `require`, `provide`,
   `distro`, `service`, `plan`) and its `skill:` entity.
 - `wayvnc-wrapper` — the launcher copied into `~/.local/bin`.
 - `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
@@ -47,7 +47,7 @@ Canonical files:
   land together.
 - Keep the wrapper's two-phase wait (Wayland socket, then sway IPC socket +
   delay) so sway has set the output resolution before wayvnc connects.
-- The VNC port is `tcp:5900` (non-HTTP); keep the `port:` entry and the
+- The VNC port is `5900` (non-HTTP); keep the `provide.endpoint` entry and the
   `addr:` runtime checks in step.
 - The `skill:` entity is the source for `/charly-selkies:wayvnc`; never edit the
   generated `SKILL.md` — regenerate it.

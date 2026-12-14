@@ -13,7 +13,7 @@ Wayland desktop over VNC on port 5900.
 | Property | Value |
 |---|---|
 | Requires | `layer-supervisord` |
-| Port | `tcp:5900` |
+| Port | `5900` |
 | Service | `wayvnc` (`~/.local/bin/wayvnc-wrapper`, `restart: always`, priority 20) |
 | Install files | `wayvnc-wrapper` |
 | Package | `wayvnc` (RPM) |
@@ -45,7 +45,7 @@ reachable `127.0.0.1:${HOST_PORT:5900}`.
 
 ## Layout
 
-- `charly.yml` — the `wayvnc:` candy entity (description, `require`, `port`,
+- `charly.yml` — the `wayvnc:` candy entity (description, `require`, `provide`,
   `distro`, `service`, `plan`) plus its `skill:` entity.
 - `wayvnc-wrapper` — the launcher copied into `~/.local/bin`.
 - `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
