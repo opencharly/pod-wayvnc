@@ -10,8 +10,9 @@ wayvnc:
             accepts a TCP connection.
         require:
             - '@github.com/opencharly/layer-supervisord:v2026.271.1817'
-        port:
-            - tcp:5900
+        provide:
+            endpoint:
+                port-5900: {port: 5900}
         distro:
             # `arch` also covers CachyOS (its distro tags are [cachyos, arch]).
             # Arch ships the latest upstream wayvnc (0.10.2 as of 2026-11).
@@ -106,5 +107,5 @@ wayvnc-skill:
         family: selkies
         owner: wayvnc
         description: |-
-            WayVNC server on port tcp:5900 for remote access to Wayland desktops.
+            WayVNC server on port 5900 for remote access to Wayland desktops.
             Use when working with VNC access, remote desktop, or wayvnc configuration.
